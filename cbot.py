@@ -2,7 +2,7 @@ from google import genai
 import requests
 
 # 1. SETUP - Notice the quotes around the API Key
-API_KEY = "AIzaSyCUtlPpPze1LcCFE82irMMtDflmoEq0BCM"
+API_KEY = "your api key"
 client = genai.Client(api_key=API_KEY)
 
 class SmartChatbot:
